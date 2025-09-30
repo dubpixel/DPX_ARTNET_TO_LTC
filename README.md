@@ -4,12 +4,7 @@
  set parameters via Art-Net (https://art-net.org.uk/).
  
  remote control offset time, playback loop, audio mute, and re-trigger.
- 
- channel map as follows. 
- 
- release binary here (single stream only):
- http://www.dubpixel.tv/stor/ARTNET_TO_SMPTE_v1dot8.zip
- 
+   
  dependencies:
  
  Mattijs's smpte~ object based on libltc by Robin Gareus.
